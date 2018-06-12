@@ -1,0 +1,2 @@
+This is a tool for translating game localisation.
+It also requires Assembly-CSharp.dll to work, so either put the exe to the `..\Steam\steamapps\common\Shoppe Keep 2\Shoppe Keep 2_Data\Managed` or put the `Assembly-CSharp.dll` from there to the same dir as the `SK2_Translator.exe`
